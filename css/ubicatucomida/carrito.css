@@ -1,0 +1,50 @@
+#alinea-d { text-align: right; }
+
+#separador1{
+  text-align: center;
+  padding: 0px;
+}
+
+#separador2{
+  text-align: center;
+  padding: 3px;
+}
+.container { margin-top: 20px; }
+
+.mb20 { margin-bottom: 20px; } 
+
+hgroup { padding-left: 15px; border-bottom: 1px solid #ccc; }
+hgroup h1 { font: 500 normal 1.625em "Roboto",Arial,Verdana,sans-serif; color: #2a3644; margin-top: 0; line-height: 1.15; }
+hgroup h2.lead { font: normal normal 1.125em "Roboto",Arial,Verdana,sans-serif; color: #2a3644; margin: 0; padding-bottom: 10px; }
+
+.thumbnail img { width: 100%; }
+
+.thumbnail { padding: 0; }
+
+.thumbnail .caption-full {
+  padding: 9px;
+  color: #333;
+}
+
+.img-cart {
+  display: block;
+  max-width: 50px;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table tr td{ border:1px solid #FFFFFF; }
+
+table tr th { background:#eee; }
+
+.panel-shadow { box-shadow: rgba(0, 0, 0, 0.3) 7px 7px 7px; }
+
+/* Customize the text color and shadow color and to optimize text legibility. */
+
+.tagline {
+  text-shadow: 0 0 10px #000;
+  color: #fff;
+}
+
+.img-center { margin: 0 auto; }
